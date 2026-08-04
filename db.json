@@ -1,0 +1,18 @@
+{
+  "objects": [
+    {
+      "id": 1,
+      "description": "Carteira de couro marrom",
+      "quantity": 1,
+      "originDescription": "Encontrado no banco do ônibus linha 123",
+      "createdAt": "2024-01-15T10:30:00.000Z"
+    },
+    {
+      "id": 2,
+      "description": "Guarda-chuva preto",
+      "quantity": 2,
+      "originDescription": "Achado na sala de espera do hospital municipal",
+      "createdAt": "2024-01-16T14:00:00.000Z"
+    }
+  ]
+}
